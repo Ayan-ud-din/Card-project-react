@@ -1,6 +1,13 @@
 # 📱 iPhone Cards
 
+
 > A modern React mini project built to practice **Props** and **Prop Drilling** by displaying a collection of iPhone product cards.
+
+
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![Vite](https://img.shields.io/badge/Vite-7-purple?logo=vite)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
+![License](https://img.shields.io/badge/Status-Learning-success)
 
 ![Project Banner](./preview.png)
 
