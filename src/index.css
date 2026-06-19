@@ -1,0 +1,111 @@
+ 
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+
+
+}
+body{
+  background-color: #DCE2F0;
+}
+.parent{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100vh;
+}
+nav{
+  margin-bottom: 20px;
+}
+img{
+  height: 210px;
+}
+.card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   
+      height: 380px;
+    width: 255px;
+    border-radius: 14px; 
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 15px;
+    margin: 13px;
+}
+.button{
+      width: 103px;
+    height: 32px;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  background-color:  #50586C;
+color: aliceblue;
+  transition: transform 0.3s ease,
+   box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  background-color: #DCE2F0;
+  color: #50586C;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+.button-part{
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 8px;
+}
+.img-part{
+  height: 80%;
+  width: 100%;
+  text-align: center;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid black;
+
+}
+.text-part{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20%;
+  width: 100%;
+  text-align: center;
+ font-size: large;
+ 
+}
+.price-part{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+
+ font-size: x-large;
+ 
+}
+.condition-part{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+  text-align: center;
+ color: silver;
+ font-weight: light;
+ font-size: small;
+}
